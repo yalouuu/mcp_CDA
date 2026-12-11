@@ -15,3 +15,4 @@ mcp:
                     # TP : ajouter explicitement les classes développées.
                     - 'App\Mcp\Tool\StarterTool'
                     - 'App\Mcp\Tool\CategoryTool'
+                    - 'App\Mcp\Tool\BookTool'
